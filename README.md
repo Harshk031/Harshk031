@@ -71,17 +71,12 @@ I'm a passionate JavaScript developer who loves building tools that make a real 
 
 [→ Check out EduLens](https://github.com/Harshk031/edulens)
 
-## 📊 GitHub Stats
+## 💼 Current Focus
 
-<div align="center">
-
-![Harsh's GitHub stats](https://github-readme-stats.vercel.app/api?username=Harshk031&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Harshk031&layout=compact&theme=radical&hide_border=true&bg_color=0D1117)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Harshk031&theme=radical&hide_border=true&background=0D1117)
-
-</div>
+- 🔨 Building **EduLens** - Making learning from videos more effective
+- 📚 Expanding my project portfolio with diverse applications
+- 🌱 Learning advanced React patterns and system architecture
+- 🤝 Open to collaborating on interesting projects
 
 ## 🎯 What I'm Working On
 
